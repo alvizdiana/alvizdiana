@@ -6,6 +6,6 @@ I enjoy build every project, especially something related with UI (frontend).
 
 My main tech stack is ReactJS, TailwindCSS, and PHP. I'm familiar with SQL too, I enjoy doing data processing, visualization, and analysis.
 
-Among my few project, [berrybeaute](https://github.com/alvizdiana/berrybeaute) is my favorite. As I said before, frontend is my favorite area, so.. that project describe me the best.
+Check my newest project, [CafeInder](https://cafeinder-three.vercel.app/). For now, that's my favorite project.
 
-If you wanna know me more, feel free to visit my [portfolio](https://alvizdiana.github.io/alviizdiana-2025/)🕊️
+If you wanna know me more, feel free to visit my [portfolio](https://alviizdiana26.framer.website/)🕊️
